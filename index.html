@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Bewdley Bootcamp — Week of 23 November</title>
+<title>Bewdley Bootcamp — Week of 30 November</title>
 <meta name="description" content="This week's training at Bewdley Bootcamp.">
 <meta name="theme-color" content="#F5F2EC">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -243,7 +243,7 @@ p{margin:0 0 var(--sp-4)}
   <div class="bb-wrap">
     <span class="bb-eyebrow wk-mast__eyebrow">This week's training</span>
     <h1 class="wk-mast__mark"><span>Bewdley</span><span>Bootcamp</span></h1>
-    <p class="wk-mast__meta">Week of <b id="wk-range">Mon 23 – Sun 29 Nov</b> · <span id="wk-count"></span></p>
+    <p class="wk-mast__meta">Week of <b id="wk-range">Mon 30 Nov – Sun 6 Dec</b> · <span id="wk-count"></span></p>
     <a class="wk-cta wk-cta--top" id="wk-track-top" href="#" target="_blank" rel="noopener">Click Here to Log Your Weights</a>
   </div>
 </header>
@@ -291,128 +291,128 @@ p{margin:0 0 var(--sp-4)}
    ======================================================================= */
 const WEEK = {
   trackUrl:"https://track.bewdleybootcamp.co.uk",
-  range:"Mon 23 – Sun 29 Nov",
+  range:"Mon 30 Nov – Sun 6 Dec",
   days:[
-    { day:"Mon", date:"23 Nov", kindLabel:"Strength",
-      title:"Deadlift Pre-Test",
-      tags:[{text:"1RM pre-test · full test Mon 30 Nov",mark:true},"Barbell","Partner finisher"],
+    { day:"Mon", date:"30 Nov", kindLabel:"Test Day",
+      title:"Deadlift 1 Rep Max",
+      tags:[{text:"1RM test · vs pre-test 23 Nov",mark:true},"Barbell","Build to a heavy single"],
       blocks:[
-        { label:"Block A", name:"Deadlift — 5-3-1-1-1", how:"Five sets, climbing. A run-through for next Monday's full 1RM test.",
-          moves:[{name:"Barbell Deadlift", pre:"5-3-1-1-1", note:"70 · 80 · 85 · 90 · 90%"}],
-          foot:"<b>Next Monday, 30 November, is the full 1RM test.</b> Today's 90% singles should move cleanly — log how they felt, it'll help decide where you open next week."},
-        { label:"Finisher", name:"In Pairs — 3 Rounds Each", how:"You go, I go. One partner does the whole round, then swap.",
+        { label:"The test", name:"5-3-1-1-1 and Up", how:"Climb through the warm-up percentages, then keep adding weight one single at a time until you find your max.",
           moves:[
-            {pos:"1", name:"Deadlifts", pre:"× 8", note:"50% of 1RM"},
-            {pos:"2", name:"Press Ups", pre:"× 8"},
-            {pos:"3", name:"High Plank", pre:"30s"}
-          ]}
-      ]},
-
-    { day:"Tue", date:"24 Nov", kindLabel:"Bootcamp 45",
-      title:"The Engine Room",
-      tags:[{text:"The Engine Room · 5/6",mark:true},"45 minutes","Pick your option"],
-      blocks:[
-        { label:"Main piece", name:"Every 5 Minutes × 4 Rounds", how:"Two options on every line. If last week felt comfortable, take the longer one.",
-          moves:[
-            {pos:"1", name:"Row", pre:"200 / 250m"},
-            {pos:"2", name:"Shuttle Runs", pre:"× 9 / 15"},
-            {pos:"3", name:"Low Plank", pre:"45 / 60s"}
+            {pos:"1", name:"Deadlift", pre:"× 5", note:"70%"},
+            {pos:"2", name:"Deadlift", pre:"× 3", note:"80%"},
+            {pos:"3", name:"Deadlift", pre:"× 1", note:"90%"},
+            {pos:"4", name:"Deadlift", pre:"× 1", note:"95%"},
+            {pos:"5+", name:"Deadlift", sub:"Small jumps until you find your max", pre:"× 1"}
           ],
-          foot:"<b>Same 5 minute window as last week — the work goes up instead.</b> Pick your option before round one and stick with it for all four."}
+          foot:"<b>Use last week's pre-test to pick your jumps.</b> If the 90% singles flew, go bigger. If they were a fight, small jumps from 95%. A max with good shape counts — one that rounds over doesn't."}
       ]},
 
-    { day:"Wed", date:"25 Nov", kindLabel:"Conditioning",
-      title:"Two AMRAPs",
-      tags:["Bodyweight · Rope · Dumbbells · Kettlebells · Power Bag","20 minutes of work"],
+    { day:"Tue", date:"1 Dec", kindLabel:"Bootcamp 45",
+      title:"40/20 Circuit",
+      tags:["45 minutes","Kettlebells · Box · Dumbbells"],
       blocks:[
-        { label:"AMRAP 1", name:"10 Minutes",
+        { label:"Main piece", name:"40s Work / 20s Rest × 3 Rounds",
           moves:[
-            {pos:"1", name:"Air Squats", pre:"× 10"},
-            {pos:"2", name:"Sit Ups", pre:"× 10"},
-            {pos:"3", name:"Skips", pre:"30-60"}
-          ]},
-        { label:"AMRAP 2", name:"10 Minutes",
-          moves:[
-            {pos:"1", name:"Alternating DB Floor Press", pre:"× 10"},
-            {pos:"2", name:"Alternating Gorilla Rows", pre:"× 10"},
-            {pos:"3", name:"Power Bag Clean & Press", pre:"× 5"}
-          ]}
-      ]},
-
-    { day:"Thu", date:"26 Nov", kindLabel:"Bootcamp 45",
-      title:"The Engine Room",
-      tags:[{text:"The Engine Room · 6/6",mark:true},"Last session of the block","45 minutes"],
-      blocks:[
-        { label:"Main piece", name:"60s Work / 30s Rest × 2 Rounds", how:"A minute on each station, 30 seconds off. Twelve minutes in total.",
-          moves:[
-            {pos:"1", name:"Row", pre:"60 / 30"},
-            {pos:"2", name:"Step Ups", pre:"60 / 30"},
-            {pos:"3", name:"KB Suitcase High Knees", pre:"60 / 30"},
-            {pos:"4", name:"Plate Ground to Overhead", pre:"60 / 30"}
+            {pos:"1", name:"KB Swings", pre:"40 / 20"},
+            {pos:"2", name:"Burpees", pre:"40 / 20"},
+            {pos:"3", name:"Box Side Steps", pre:"40 / 20"},
+            {pos:"4", name:"Renegade Rows", pre:"40 / 20"},
+            {pos:"5", name:"Shuttles", pre:"40 / 20"},
+            {pos:"6", name:"Squat Jumps", pre:"40 / 20"}
           ],
-          foot:"<b>Same stations as session 2 — rest is down to 30 seconds.</b> It started at 60. That's the block."},
-        { label:"Finisher", name:"Mexican Waves — Groups of 3–4", how:"Go one after another round the group, like a wave. Everyone does 1, then everyone does 2, and so on up.",
-          moves:[
-            {pos:"1", name:"Press Up Mexican Wave", pre:"1-2-3-4-5"},
-            {pos:"2", name:"KB Swings Mexican Wave", pre:"5-10-15-20"}
-          ]}
+          foot:"<b>90 seconds rest between rounds.</b>"}
       ]},
 
-    { day:"Fri", date:"27 Nov", kindLabel:"Strength",
-      title:"Rows + Shoulders",
-      tags:["Barbell · Dumbbells · Kettlebells · Plates","Upper body"],
+    { day:"Wed", date:"2 Dec", kindLabel:"Conditioning",
+      title:"Bodyweight + Steady Pace",
+      tags:["Bar · Kettlebells · Box · Med Ball","Two pieces"],
       blocks:[
-        { label:"Block A", name:"Barbell Row",
-          moves:[{name:"Barbell Row", pre:"3 × 6"}]},
-        { label:"Block B", name:"Superset × 3 Sets",
+        { label:"Part 1", name:"5 Rounds",
           moves:[
-            {name:"DB Pull Overs", pre:"× 10"},
-            {name:"KB Horn Grip Curls", pre:"× 10"}
-          ]},
-        { label:"Block C", name:"Superset × 3 Sets",
+            {pos:"1", name:"Pull Ups", sub:"Use your Couch to Pull Up level", pre:"× 5"},
+            {pos:"2", name:"Press Ups", pre:"× 10"},
+            {pos:"3", name:"Squats", pre:"× 15"}
+          ],
+          foot:"<b>60 seconds rest per round.</b> Bands, negatives or box-assisted — whatever version you finished the block on."},
+        { label:"Part 2", name:"12 Minutes — Steady Pace", how:"Keep moving through the three for the full twelve minutes. Conversational effort, not a sprint.",
           moves:[
-            {name:"DB Front Raises", pre:"× 10"},
-            {name:"Plate Reverse Flys", pre:"× 10"}
+            {pos:"1", name:"KB Carry", pre:"60m"},
+            {pos:"2", name:"Box Step Overs", pre:"× 10"},
+            {pos:"3", name:"Med Ball Over Shoulder", pre:"× 3"}
           ]}
       ]},
 
-    { day:"Sat", date:"28 Nov", kindLabel:"Strength",
-      title:"Every 90s + Circuit",
-      tags:["Bar · Dumbbells · Kettlebells · Med Ball","Alternating sets"],
+    { day:"Thu", date:"3 Dec", kindLabel:"Bootcamp 45",
+      title:"Tabata + Partner Ladder",
+      tags:["45 minutes","Rope · Dumbbells · Bodyweight"],
       blocks:[
-        { label:"Block A", name:"Every 90s — 4 Sets Each", how:"Alternate between the two. Eight intervals, twelve minutes.",
+        { label:"Main piece", name:"Tabata × 3", how:"Each tabata is 8 × 20s work / 10s rest, alternating between the pair. 2 minutes rest between them.",
           moves:[
-            {pos:"A", name:"Chin Ups", pre:"× 5"},
-            {pos:"B", name:"Heels Elevated Goblet Squats", pre:"× 8-10"}
+            {pos:"1A", name:"Jumping Jacks", pre:"20 / 10"},
+            {pos:"1B", name:"Russian Twists", pre:"20 / 10"},
+            {pos:"2A", name:"Toe Taps", pre:"20 / 10"},
+            {pos:"2B", name:"Battle Rope", pre:"20 / 10"},
+            {pos:"3A", name:"Skaters", pre:"20 / 10"},
+            {pos:"3B", name:"Dips", pre:"20 / 10"}
           ]},
-        { label:"Block B", name:"Every 90s — 4 Sets Each", how:"Same again with the second pair.",
+        { label:"Finisher", name:"In Pairs — 10-8-6-4-2", how:"6 minute time cap. One partner works, the other holds a plank until it's their turn.",
           moves:[
-            {pos:"A", name:"KB Goblet Reverse Lunges", sub:"5 each side", pre:"× 10"},
-            {pos:"B", name:"DB Push Press", pre:"× 8-10"}
-          ]},
-        { label:"Finisher", name:"30s On / 30s Rest × 2 Rounds",
+            {pos:"1", name:"DB Thrusters", pre:"10-8-6-4-2"},
+            {pos:"2", name:"DB Snatches", pre:"10-8-6-4-2"},
+            {pos:"3", name:"Plank Jacks", pre:"10-8-6-4-2"}
+          ],
+          foot:"<b>Hold a plank while your partner works.</b> Your rest is the plank."}
+      ]},
+
+    { day:"Fri", date:"4 Dec", kindLabel:"Strength",
+      title:"Row Retest + Bench",
+      tags:[{text:"Retest · vs 16 Oct",mark:true},"Barbell · Dumbbells · Kettlebells"],
+      blocks:[
+        { label:"Block A", name:"Barbell Row — Find a Heavy 5", how:"Build up to the heaviest clean set of five you can do.",
+          moves:[{name:"Barbell Row", pre:"Heavy 5"}],
+          foot:"<b>Check it against your heavy 5 from 16 October</b> and log both in the tracker."},
+        { label:"Block B", name:"Bench Press",
+          moves:[{name:"Barbell Bench Press", pre:"4 × 8"}]},
+        { label:"Block C", name:"Accessories",
           moves:[
-            {pos:"1", name:"Shoulder Taps", pre:"30 / 30"},
-            {pos:"2", name:"Wall Balls", pre:"30 / 30"},
-            {pos:"3", name:"Russian Twists", pre:"30 / 30"}
+            {name:"Alternating DB Curls", pre:"3 × 16"},
+            {name:"KB Pull Throughs", pre:"3 × 16"}
           ]}
       ]},
 
-    { day:"Sun", date:"29 Nov", kindLabel:"Rest", title:"Rest Day", rest:true }
+    { day:"Sat", date:"5 Dec", kindLabel:"Strength",
+      title:"Squat + Sumo",
+      tags:["Barbell · Sandbag · Rower","Descending reps"],
+      blocks:[
+        { label:"Superset 1", name:"Back Squat + Hip Thrust", how:"Descending reps on the squat — 8, 6, 4, 4. Add weight as they come down.",
+          moves:[
+            {name:"Back Squats", pre:"8-6-4-4"},
+            {name:"Sandbag Hip Thrusts", pre:"× 10"}
+          ]},
+        { label:"Superset 2", name:"Sumo Deadlift + Lunge", how:"Same again — 8, 6, 4, 4 on the sumo.",
+          moves:[
+            {name:"Sumo Deadlift", pre:"8-6-4-4"},
+            {name:"Curtsey Lunges", sub:"5 each side", pre:"× 10"}
+          ]},
+        { label:"Finisher", name:"Rower Intervals", how:"In pairs or threes. Take turns on the rower.",
+          moves:[{name:"Row", sub:"Each person", pre:"3 × 300m"}]}
+      ]},
+
+    { day:"Sun", date:"6 Dec", kindLabel:"Event", title:"Santa Fun Run",
+      rest:true, restTitle:"Kemp Hospice Santa Fun Run!!",
+      restNote:"Details to follow." }
   ],
 
   glossary:[
-    ["1RM","The heaviest single rep you can lift. Next Monday is the full test."],
-    ["Pre-test","A run-through at sub-max weights so the real test day holds no surprises."],
-    ["YGIG","You go, I go. One partner works while the other rests, then you swap."],
-    ["AMRAP","As many rounds as possible in the time given."],
-    ["Mexican Wave","Going round the group one person at a time. Each step up in reps happens once everyone's done the last one."],
-    ["Heels elevated","Heels raised on a plate or wedge, so you can sit deeper and stay upright."],
-    ["Horn grip","Holding the kettlebell by the two sides of the handle rather than the middle."],
-    ["Push press","A small dip and drive through the legs to start the weight moving, then press to lockout."],
-    ["Reverse flys","Bent over, arms out wide, squeezing the shoulder blades together."],
-    ["Gorilla Row","Bent over a pair of bells on the floor, rowing one at a time while the other stays down as a brace."],
-    ["GTOH","Ground to overhead. Any way you like, as long as it starts on the floor and finishes locked out."],
+    ["1RM","The heaviest single rep you can lift with good form. Today's number sets your percentages for the next block."],
+    ["Tabata","Twenty seconds hard, ten seconds rest, eight rounds."],
+    ["10-8-6-4-2","Five rounds with the reps coming down each time."],
+    ["Renegade Row","High plank on two dumbbells, rowing one at a time without letting the hips twist."],
+    ["Sumo deadlift","Wide stance, hands inside the knees, chest up. More legs, less back than a conventional deadlift."],
+    ["Curtsey lunge","Step one leg back and across behind the other, like a curtsey."],
+    ["Plank Jacks","High plank, jumping the feet out and in like a jumping jack."],
+    ["Pull Throughs","Bell on the floor between your feet, hinge and pass it behind and through from hand to hand."],
     ["Each side","Do the full set on one side, then repeat on the other."]
   ]
 };
