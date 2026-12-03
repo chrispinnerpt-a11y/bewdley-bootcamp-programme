@@ -154,6 +154,7 @@ p{margin:0 0 var(--sp-4)}
 .wk-gloss dd{margin:0;color:var(--ink-muted);font-weight:400}
 
 /* ——— Log weights CTA ——— */
+.wk-note{margin-top:var(--sp-4);margin-bottom:0;font-size:.95rem;font-weight:600}
 .wk-cta{display:block;width:100%;text-align:center;
   margin:var(--sp-2) 0 var(--sp-4);
   padding:1rem 1.9rem;border:2px solid var(--amber);border-radius:var(--radius-sm);
@@ -431,8 +432,25 @@ const trackTop=document.getElementById('wk-track-top');
 if(SHOW_LOG_BUTTON && WEEK.trackUrl){ trackTop.href=WEEK.trackUrl; } else { trackTop.remove(); }
 document.getElementById('wk-count').textContent=WEEK.days.filter(d=>!d.rest).length+' sessions';
 
-const todayIdx=0;   // opens on Monday. For today's day instead:
-// const todayIdx=(()=>{const j=new Date().getDay();return j===0?6:j-1;})();
+/* Opens on Monday. A link with ?date=YYYY-MM-DD (from the booking app) opens that day
+   instead, matched on the day's date ("3 Dec"). If that day isn't in this week, Monday
+   plus a short note. */
+const todayIdx=(()=>{
+  const q=new URLSearchParams(location.search).get('date');
+  if(!q) return 0;
+  const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(q);
+  const MON=['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
+  const key=(day,mon)=>day+' '+mon;
+  const want=m && +m[2]>=1 && +m[2]<=12 ? key(+m[3],MON[+m[2]-1]) : null;
+  const norm=s=>{const p=/^\s*(\d{1,2})\s+([A-Za-z]{3})/.exec(String(s||''));return p?key(+p[1],p[2].toLowerCase()):null;};
+  const i=want?WEEK.days.findIndex(d=>norm(d.date)===want):-1;
+  if(i>=0) return i;
+  const note=document.createElement('p');
+  note.className='wk-note bb-wrap'; note.setAttribute('role','status');
+  note.textContent="That day's workout isn't up yet. Here's this week.";
+  document.getElementById('wk-day').before(note);
+  return 0;
+})();
 
 WEEK.days.forEach((d,i)=>{
   const b=document.createElement('button');
