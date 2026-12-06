@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Bewdley Bootcamp — Week of 30 November</title>
+<title>Bewdley Bootcamp — Week of 7 December</title>
 <meta name="description" content="This week's training at Bewdley Bootcamp.">
 <meta name="theme-color" content="#F5F2EC">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -154,7 +154,6 @@ p{margin:0 0 var(--sp-4)}
 .wk-gloss dd{margin:0;color:var(--ink-muted);font-weight:400}
 
 /* ——— Log weights CTA ——— */
-.wk-note{margin-top:var(--sp-4);margin-bottom:0;font-size:.95rem;font-weight:600}
 .wk-cta{display:block;width:100%;text-align:center;
   margin:var(--sp-2) 0 var(--sp-4);
   padding:1rem 1.9rem;border:2px solid var(--amber);border-radius:var(--radius-sm);
@@ -244,7 +243,7 @@ p{margin:0 0 var(--sp-4)}
   <div class="bb-wrap">
     <span class="bb-eyebrow wk-mast__eyebrow">This week's training</span>
     <h1 class="wk-mast__mark"><span>Bewdley</span><span>Bootcamp</span></h1>
-    <p class="wk-mast__meta">Week of <b id="wk-range">Mon 30 Nov – Sun 6 Dec</b> · <span id="wk-count"></span></p>
+    <p class="wk-mast__meta">Week of <b id="wk-range">Mon 7 – Sun 13 Dec</b> · <span id="wk-count"></span></p>
     <a class="wk-cta wk-cta--top" id="wk-track-top" href="#" target="_blank" rel="noopener">Click Here to Log Your Weights</a>
   </div>
 </header>
@@ -292,24 +291,24 @@ p{margin:0 0 var(--sp-4)}
    ======================================================================= */
 const WEEK = {
   trackUrl:"https://track.bewdleybootcamp.co.uk",
-  range:"Mon 30 Nov – Sun 6 Dec",
+  range:"Mon 7 – Sun 13 Dec",
   days:[
-    { day:"Mon", date:"30 Nov", kindLabel:"Test Day",
-      title:"Deadlift 1 Rep Max",
-      tags:[{text:"1RM test · vs pre-test 23 Nov",mark:true},"Barbell","Build to a heavy single"],
+    { day:"Mon", date:"7 Dec", kindLabel:"Conditioning",
+      title:"Bodyweight Blocks + Rower",
+      tags:["Bar · Bodyweight · Rower","Target 20 minutes"],
       blocks:[
-        { label:"The test", name:"5-3-1-1-1 and Up", how:"Climb through the warm-up percentages, then keep adding weight one single at a time until you find your max.",
+        { label:"Main piece", name:"2 Rounds, Rest, Repeat × 5", how:"Two rounds straight through, then 60–90 seconds rest. Do that five times — ten rounds in all.",
           moves:[
-            {pos:"1", name:"Deadlift", pre:"× 5", note:"70%"},
-            {pos:"2", name:"Deadlift", pre:"× 3", note:"80%"},
-            {pos:"3", name:"Deadlift", pre:"× 1", note:"90%"},
-            {pos:"4", name:"Deadlift", pre:"× 1", note:"95%"},
-            {pos:"5+", name:"Deadlift", sub:"Small jumps until you find your max", pre:"× 1"}
+            {pos:"1", name:"Pull Ups", sub:"Band or box assisted where needed", pre:"× 5"},
+            {pos:"2", name:"Press Ups", pre:"× 10"},
+            {pos:"3", name:"Squats", pre:"× 15"}
           ],
-          foot:"<b>Use last week's pre-test to pick your jumps.</b> If the 90% singles flew, go bigger. If they were a fight, small jumps from 95%. A max with good shape counts — one that rounds over doesn't."}
+          foot:"<b>Target 20 minutes.</b> 50 pull ups, 100 press ups, 150 squats by the end."},
+        { label:"Finisher", name:"Rower Intervals", how:"In pairs or threes. Take turns on the rower.",
+          moves:[{name:"Row", sub:"Each person", pre:"3 × 250 / 300m"}]}
       ]},
 
-    { day:"Tue", date:"1 Dec", kindLabel:"Bootcamp 45",
+    { day:"Tue", date:"8 Dec", kindLabel:"Bootcamp 45",
       title:"40/20 Circuit",
       tags:["45 minutes","Kettlebells · Box · Dumbbells"],
       blocks:[
@@ -320,33 +319,34 @@ const WEEK = {
             {pos:"3", name:"Box Side Steps", pre:"40 / 20"},
             {pos:"4", name:"Renegade Rows", pre:"40 / 20"},
             {pos:"5", name:"Shuttles", pre:"40 / 20"},
-            {pos:"6", name:"Squat Jumps", pre:"40 / 20"}
+            {pos:"6", name:"Sprinter Sit Ups", pre:"40 / 20"}
           ],
           foot:"<b>90 seconds rest between rounds.</b>"}
       ]},
 
-    { day:"Wed", date:"2 Dec", kindLabel:"Conditioning",
-      title:"Bodyweight + Steady Pace",
-      tags:["Bar · Kettlebells · Box · Med Ball","Two pieces"],
+    { day:"Wed", date:"9 Dec", kindLabel:"Strength",
+      title:"Two EMOMs",
+      tags:["Landmine · Kettlebells · Dumbbells · Bar","24 minutes of EMOM"],
       blocks:[
-        { label:"Part 1", name:"5 Rounds",
+        { label:"EMOM 1", name:"3 Rounds", how:"One movement a minute. The fourth minute is rest.",
           moves:[
-            {pos:"1", name:"Pull Ups", sub:"Use your Couch to Pull Up level", pre:"× 5"},
-            {pos:"2", name:"Press Ups", pre:"× 10"},
-            {pos:"3", name:"Squats", pre:"× 15"}
-          ],
-          foot:"<b>60 seconds rest per round.</b> Bands, negatives or box-assisted — whatever version you finished the block on."},
-        { label:"Part 2", name:"12 Minutes — Steady Pace", how:"Keep moving through the three for the full twelve minutes. Conversational effort, not a sprint.",
+            {pos:"1", name:"Landmine Press", sub:"Right", pre:"× 8"},
+            {pos:"2", name:"Landmine Press", sub:"Left", pre:"× 8"},
+            {pos:"3", name:"Gorilla Rows", pre:"× 16"},
+            {pos:"4", name:"Rest", pre:"60s"}
+          ]},
+        { label:"EMOM 2", name:"3 Rounds", how:"Same format.",
           moves:[
-            {pos:"1", name:"KB Carry", pre:"60m"},
-            {pos:"2", name:"Box Step Overs", pre:"× 10"},
-            {pos:"3", name:"Med Ball Over Shoulder", pre:"× 3"}
+            {pos:"1", name:"Body Rows", pre:"× 6"},
+            {pos:"2", name:"Dips", pre:"× 8"},
+            {pos:"3", name:"Alternating DB Bench Press", pre:"× 16"},
+            {pos:"4", name:"Rest", pre:"60s"}
           ]}
       ]},
 
-    { day:"Thu", date:"3 Dec", kindLabel:"Bootcamp 45",
-      title:"Tabata + Partner Ladder",
-      tags:["45 minutes","Rope · Dumbbells · Bodyweight"],
+    { day:"Thu", date:"10 Dec", kindLabel:"Bootcamp 45",
+      title:"Tabata × 3",
+      tags:["45 minutes","Rope · Bodyweight"],
       blocks:[
         { label:"Main piece", name:"Tabata × 3", how:"Each tabata is 8 × 20s work / 10s rest, alternating between the pair. 2 minutes rest between them.",
           moves:[
@@ -356,101 +356,73 @@ const WEEK = {
             {pos:"2B", name:"Battle Rope", pre:"20 / 10"},
             {pos:"3A", name:"Skaters", pre:"20 / 10"},
             {pos:"3B", name:"Dips", pre:"20 / 10"}
-          ]},
-        { label:"Finisher", name:"In Pairs — 10-8-6-4-2", how:"6 minute time cap. One partner works, the other holds a plank until it's their turn.",
-          moves:[
-            {pos:"1", name:"DB Thrusters", pre:"10-8-6-4-2"},
-            {pos:"2", name:"DB Snatches", pre:"10-8-6-4-2"},
-            {pos:"3", name:"Plank Jacks", pre:"10-8-6-4-2"}
           ],
-          foot:"<b>Hold a plank while your partner works.</b> Your rest is the plank."}
+          foot:"<b>Same three tabatas as last Thursday.</b> Count your reps on each and try to beat last week."}
       ]},
 
-    { day:"Fri", date:"4 Dec", kindLabel:"Strength",
-      title:"Row Retest + Bench",
-      tags:[{text:"Retest · vs 16 Oct",mark:true},"Barbell · Dumbbells · Kettlebells"],
+    { day:"Fri", date:"11 Dec", kindLabel:"Strength",
+      title:"Squats + Tri-Set",
+      tags:["Barbell · Med Ball · Bodyweight","Moderate loads"],
       blocks:[
-        { label:"Block A", name:"Barbell Row — Find a Heavy 5", how:"Build up to the heaviest clean set of five you can do.",
-          moves:[{name:"Barbell Row", pre:"Heavy 5"}],
-          foot:"<b>Check it against your heavy 5 from 16 October</b> and log both in the tracker."},
-        { label:"Block B", name:"Bench Press",
-          moves:[{name:"Barbell Bench Press", pre:"4 × 8"}]},
-        { label:"Block C", name:"Accessories",
+        { label:"Block A", name:"Squats", how:"Four sets of six.",
+          moves:[{name:"Back Squat", pre:"4 × 6", note:"60–70% of 1RM"}]},
+        { label:"Block B", name:"Tri-Set × 3",
           moves:[
-            {name:"Alternating DB Curls", pre:"3 × 16"},
-            {name:"KB Pull Throughs", pre:"3 × 16"}
+            {pos:"1", name:"Reverse Lunges", pre:"× 10"},
+            {pos:"2", name:"Body Weight Cyclist Squats", pre:"× 10"},
+            {pos:"3", name:"Low Plank", pre:"30s"}
+          ],
+          foot:"<b>90 seconds rest between sets.</b>"},
+        { label:"Finisher", name:"3 Rounds For Time",
+          moves:[
+            {pos:"1", name:"Med Ball Slams", pre:"× 5"},
+            {pos:"2", name:"Mountain Climbers", pre:"× 30"}
           ]}
       ]},
 
-    { day:"Sat", date:"5 Dec", kindLabel:"Strength",
-      title:"Squat + Sumo",
-      tags:["Barbell · Sandbag · Rower","Descending reps"],
+    { day:"Sat", date:"12 Dec", kindLabel:"Strength",
+      title:"Sumo + AMRAP",
+      tags:["Barbell · Rower · Kettlebells · Dumbbells","12 minute AMRAP"],
       blocks:[
-        { label:"Superset 1", name:"Back Squat + Hip Thrust", how:"Descending reps on the squat — 8, 6, 4, 4. Add weight as they come down.",
+        { label:"Block A", name:"Sumo Deadlift", how:"Four sets of six.",
+          moves:[{name:"Sumo Deadlift", pre:"4 × 6"}]},
+        { label:"Finisher", name:"AMRAP 12 Minutes",
           moves:[
-            {name:"Back Squats", pre:"8-6-4-4"},
-            {name:"Sandbag Hip Thrusts", pre:"× 10"}
-          ]},
-        { label:"Superset 2", name:"Sumo Deadlift + Lunge", how:"Same again — 8, 6, 4, 4 on the sumo.",
-          moves:[
-            {name:"Sumo Deadlift", pre:"8-6-4-4"},
-            {name:"Curtsey Lunges", sub:"5 each side", pre:"× 10"}
-          ]},
-        { label:"Finisher", name:"Rower Intervals", how:"In pairs or threes. Take turns on the rower.",
-          moves:[{name:"Row", sub:"Each person", pre:"3 × 300m"}]}
+            {pos:"1", name:"Row", pre:"5 cals"},
+            {pos:"2", name:"Goblet Knee to Stands", pre:"× 12"},
+            {pos:"3", name:"DB / KB Clean & Press", pre:"× 12"}
+          ]}
       ]},
 
-    { day:"Sun", date:"6 Dec", kindLabel:"Event", title:"Santa Fun Run",
-      rest:true, restTitle:"Kemp Hospice Santa Fun Run!!",
-      restNote:"Details to follow." }
+    { day:"Sun", date:"13 Dec", kindLabel:"Run Club", title:"Rise Up Run Club",
+      rest:true, restTitle:"Rise Up Run Club",
+      restNote:"Starts 9.30am" }
   ],
 
   glossary:[
-    ["1RM","The heaviest single rep you can lift with good form. Today's number sets your percentages for the next block."],
+    ["EMOM","Every minute on the minute. Start the next movement when the next minute begins."],
     ["Tabata","Twenty seconds hard, ten seconds rest, eight rounds."],
-    ["10-8-6-4-2","Five rounds with the reps coming down each time."],
+    ["AMRAP","As many rounds as possible in the time given."],
+    ["Cyclist squat","Heels raised on a plate or wedge, feet close together, sitting straight down. Hits the quads hard."],
+    ["Sprinter sit up","A sit up that finishes with one knee driving up to the opposite elbow, alternating sides."],
+    ["Knee to stand","Goblet hold, kneel down one knee at a time, then stand back up."],
     ["Renegade Row","High plank on two dumbbells, rowing one at a time without letting the hips twist."],
+    ["Gorilla Row","Bent over a pair of bells on the floor, rowing one at a time while the other stays down as a brace."],
     ["Sumo deadlift","Wide stance, hands inside the knees, chest up. More legs, less back than a conventional deadlift."],
-    ["Curtsey lunge","Step one leg back and across behind the other, like a curtsey."],
-    ["Plank Jacks","High plank, jumping the feet out and in like a jumping jack."],
-    ["Pull Throughs","Bell on the floor between your feet, hinge and pass it behind and through from hand to hand."],
-    ["Each side","Do the full set on one side, then repeat on the other."]
+    ["For time","Complete the work as fast as you can while the form holds up."]
   ]
 };
 
 /* ——— Render ——— */
-/* "Log Your Weights" buttons go to My numbers in the booking app (members log there;
-   track is staff-only). Kept outside WEEK so pasting a new week doesn't change them. */
-const SHOW_LOG_BUTTON=true;
-const LOG_URL='https://booking.bewdleybootcamp.co.uk/#/numbers';
-
 const rail=document.getElementById('wk-rail'), panel=document.getElementById('wk-day');
 const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 
 document.getElementById('wk-range').textContent=WEEK.range;
-const trackTop=document.getElementById('wk-track-top');
-if(SHOW_LOG_BUTTON){ trackTop.href=LOG_URL; } else { trackTop.remove(); }
+document.getElementById('wk-track-top').href=WEEK.trackUrl;
 document.getElementById('wk-count').textContent=WEEK.days.filter(d=>!d.rest).length+' sessions';
 
-/* Opens on Monday. A link with ?date=YYYY-MM-DD (from the booking app) opens that day
-   instead, matched on the day's date ("3 Dec"). If that day isn't in this week, Monday
-   plus a short note. */
-const todayIdx=(()=>{
-  const q=new URLSearchParams(location.search).get('date');
-  if(!q) return 0;
-  const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(q);
-  const MON=['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
-  const key=(day,mon)=>day+' '+mon;
-  const want=m && +m[2]>=1 && +m[2]<=12 ? key(+m[3],MON[+m[2]-1]) : null;
-  const norm=s=>{const p=/^\s*(\d{1,2})\s+([A-Za-z]{3})/.exec(String(s||''));return p?key(+p[1],p[2].toLowerCase()):null;};
-  const i=want?WEEK.days.findIndex(d=>norm(d.date)===want):-1;
-  if(i>=0) return i;
-  const note=document.createElement('p');
-  note.className='wk-note bb-wrap'; note.setAttribute('role','status');
-  note.textContent="That day's workout isn't up yet. Here's this week.";
-  document.getElementById('wk-day').before(note);
-  return 0;
-})();
+const todayIdx=0;   // opens on Monday. For today's day instead:
+// const todayIdx=(()=>{const j=new Date().getDay();return j===0?6:j-1;})();
 
 WEEK.days.forEach((d,i)=>{
   const b=document.createElement('button');
@@ -522,10 +494,8 @@ function select(i){
     h+='<button type="button" class="wk-jump" onclick="jumpToLevels()">Find your level \u2193</button>';
   }
 
-  if(SHOW_LOG_BUTTON){
-    h+='<a class="wk-cta" href="'+LOG_URL+'" target="_blank" rel="noopener">'
-      + 'Click Here to Log Your Weights<span class="wk-cta__sub">'+d.day+' '+d.date+'</span></a>';
-  }
+  h+='<a class="wk-cta" href="'+WEEK.trackUrl+'" target="_blank" rel="noopener">'
+    + 'Click Here to Log Your Weights<span class="wk-cta__sub">'+d.day+' '+d.date+'</span></a>';
 
   panel.innerHTML=h+'</section>';
   panel.querySelectorAll('.wk-tempo').forEach(btn=>{
