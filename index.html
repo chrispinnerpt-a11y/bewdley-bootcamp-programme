@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Bewdley Bootcamp — Week of 7 December</title>
+<title>Bewdley Bootcamp — Week of 14 December</title>
 <meta name="description" content="This week's training at Bewdley Bootcamp.">
 <meta name="theme-color" content="#F5F2EC">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -243,7 +243,7 @@ p{margin:0 0 var(--sp-4)}
   <div class="bb-wrap">
     <span class="bb-eyebrow wk-mast__eyebrow">This week's training</span>
     <h1 class="wk-mast__mark"><span>Bewdley</span><span>Bootcamp</span></h1>
-    <p class="wk-mast__meta">Week of <b id="wk-range">Mon 7 – Sun 13 Dec</b> · <span id="wk-count"></span></p>
+    <p class="wk-mast__meta">Week of <b id="wk-range">Mon 14 – Sun 20 Dec</b> · <span id="wk-count"></span></p>
     <a class="wk-cta wk-cta--top" id="wk-track-top" href="#" target="_blank" rel="noopener">Click Here to Log Your Weights</a>
   </div>
 </header>
@@ -291,124 +291,118 @@ p{margin:0 0 var(--sp-4)}
    ======================================================================= */
 const WEEK = {
   trackUrl:"https://track.bewdleybootcamp.co.uk",
-  range:"Mon 7 – Sun 13 Dec",
+  range:"Mon 14 – Sun 20 Dec",
   days:[
-    { day:"Mon", date:"7 Dec", kindLabel:"Conditioning",
-      title:"Bodyweight Blocks + Rower",
-      tags:["Bar · Bodyweight · Rower","Target 20 minutes"],
+    { day:"Mon", date:"14 Dec", kindLabel:"Strength",
+      title:"Upper Supersets + Sled",
+      tags:["Dumbbells · Kettlebells · Bands · Sled · Sandbag","Rounds for load"],
       blocks:[
-        { label:"Main piece", name:"2 Rounds, Rest, Repeat × 5", how:"Two rounds straight through, then 60–90 seconds rest. Do that five times — ten rounds in all.",
+        { label:"Superset 1", name:"3 Rounds",
           moves:[
-            {pos:"1", name:"Pull Ups", sub:"Band or box assisted where needed", pre:"× 5"},
-            {pos:"2", name:"Press Ups", pre:"× 10"},
-            {pos:"3", name:"Squats", pre:"× 15"}
-          ],
-          foot:"<b>Target 20 minutes.</b> 50 pull ups, 100 press ups, 150 squats by the end."},
-        { label:"Finisher", name:"Rower Intervals", how:"In pairs or threes. Take turns on the rower.",
-          moves:[{name:"Row", sub:"Each person", pre:"3 × 250 / 300m"}]}
+            {name:"DB Single Arm Rows", sub:"Each side", pre:"× 8"},
+            {name:"Seated Biceps Hammer Curls", pre:"× 10"}
+          ]},
+        { label:"Superset 2", name:"3 Rounds",
+          moves:[
+            {name:"KB Single Arm Push Press", sub:"Each side", pre:"× 8"},
+            {name:"Band Seated Rows", pre:"× 12-15"}
+          ]},
+        { label:"Finisher", name:"4 Rounds For Load", how:"Add weight to the sled and the sandbag or ball each round if you can.",
+          moves:[
+            {pos:"1", name:"Seated Sled Pull", pre:"10m"},
+            {pos:"2", name:"Sandbag / Ball Over Unders", pre:"× 5"},
+            {pos:"3", name:"Run / Cardio / Skips", sub:"Pick one", pre:"100m / 100"}
+          ]}
       ]},
 
-    { day:"Tue", date:"8 Dec", kindLabel:"Bootcamp 45",
+    { day:"Tue", date:"15 Dec", kindLabel:"Bootcamp 45",
       title:"40/20 Circuit",
-      tags:["45 minutes","Kettlebells · Box · Dumbbells"],
+      tags:["45 minutes","Kettlebells · Box · TRX"],
       blocks:[
         { label:"Main piece", name:"40s Work / 20s Rest × 3 Rounds",
           moves:[
             {pos:"1", name:"KB Swings", pre:"40 / 20"},
             {pos:"2", name:"Burpees", pre:"40 / 20"},
             {pos:"3", name:"Box Side Steps", pre:"40 / 20"},
-            {pos:"4", name:"Renegade Rows", pre:"40 / 20"},
+            {pos:"4", name:"TRX Rows", pre:"40 / 20"},
             {pos:"5", name:"Shuttles", pre:"40 / 20"},
             {pos:"6", name:"Sprinter Sit Ups", pre:"40 / 20"}
           ],
           foot:"<b>90 seconds rest between rounds.</b>"}
       ]},
 
-    { day:"Wed", date:"9 Dec", kindLabel:"Strength",
-      title:"Two EMOMs",
-      tags:["Landmine · Kettlebells · Dumbbells · Bar","24 minutes of EMOM"],
+    { day:"Wed", date:"16 Dec", kindLabel:"Strength",
+      title:"Bench + Front Squat",
+      tags:["Barbell · Kettlebells · Dumbbells","Moderate loads"],
       blocks:[
-        { label:"EMOM 1", name:"3 Rounds", how:"One movement a minute. The fourth minute is rest.",
+        { label:"Block A", name:"Bench Press", how:"Four sets of six.",
+          moves:[{name:"Bench Press", pre:"4 × 6", note:"60–70% of 1RM"}]},
+        { label:"Block B", name:"Front Squat",
+          moves:[{name:"KB / DB Front Squat", pre:"4 × 6"}]},
+        { label:"Finisher", name:"Core Tri-Set × 3 Rounds",
           moves:[
-            {pos:"1", name:"Landmine Press", sub:"Right", pre:"× 8"},
-            {pos:"2", name:"Landmine Press", sub:"Left", pre:"× 8"},
-            {pos:"3", name:"Gorilla Rows", pre:"× 16"},
-            {pos:"4", name:"Rest", pre:"60s"}
-          ]},
-        { label:"EMOM 2", name:"3 Rounds", how:"Same format.",
-          moves:[
-            {pos:"1", name:"Body Rows", pre:"× 6"},
-            {pos:"2", name:"Dips", pre:"× 8"},
-            {pos:"3", name:"Alternating DB Bench Press", pre:"× 16"},
-            {pos:"4", name:"Rest", pre:"60s"}
+            {pos:"1", name:"Dead Bugs", pre:"× 20"},
+            {pos:"2", name:"Leg Raises", pre:"× 10"},
+            {pos:"3", name:"Plank Raises", pre:"× 5"}
           ]}
       ]},
 
-    { day:"Thu", date:"10 Dec", kindLabel:"Bootcamp 45",
-      title:"Tabata × 3",
+    { day:"Thu", date:"17 Dec", kindLabel:"Bootcamp 45",
+      title:"20/20/20",
       tags:["45 minutes","Rope · Bodyweight"],
       blocks:[
-        { label:"Main piece", name:"Tabata × 3", how:"Each tabata is 8 × 20s work / 10s rest, alternating between the pair. 2 minutes rest between them.",
+        { label:"Main piece", name:"20/20/20 × 4 Rounds", how:"20 seconds on A, 20 seconds on B, 20 seconds rest. Four rounds of each pair, 2 minutes rest between pairs.",
           moves:[
-            {pos:"1A", name:"Jumping Jacks", pre:"20 / 10"},
-            {pos:"1B", name:"Russian Twists", pre:"20 / 10"},
-            {pos:"2A", name:"Toe Taps", pre:"20 / 10"},
-            {pos:"2B", name:"Battle Rope", pre:"20 / 10"},
-            {pos:"3A", name:"Skaters", pre:"20 / 10"},
-            {pos:"3B", name:"Dips", pre:"20 / 10"}
+            {pos:"1A", name:"Jumping Jacks", pre:"20s"},
+            {pos:"1B", name:"Battle Rope", pre:"20s"},
+            {pos:"2A", name:"Toe Tap Crunches", pre:"20s"},
+            {pos:"2B", name:"Russian Twists", pre:"20s"},
+            {pos:"3A", name:"Skaters", pre:"20s"},
+            {pos:"3B", name:"Dips", pre:"20s"}
           ],
-          foot:"<b>Same three tabatas as last Thursday.</b> Count your reps on each and try to beat last week."}
+          foot:"<b>2 minutes rest between pairs.</b> Each pair takes four minutes."}
       ]},
 
-    { day:"Fri", date:"11 Dec", kindLabel:"Strength",
-      title:"Squats + Tri-Set",
-      tags:["Barbell · Med Ball · Bodyweight","Moderate loads"],
+    { day:"Fri", date:"18 Dec", kindLabel:"Conditioning",
+      title:"Eris",
+      tags:[{text:"Goddess of Chaos",mark:true},"Bar · Bodyweight","40 minute cap"],
       blocks:[
-        { label:"Block A", name:"Squats", how:"Four sets of six.",
-          moves:[{name:"Back Squat", pre:"4 × 6", note:"60–70% of 1RM"}]},
-        { label:"Block B", name:"Tri-Set × 3",
+        { label:"Main piece", name:"20 Rounds For Time",
           moves:[
-            {pos:"1", name:"Reverse Lunges", pre:"× 10"},
-            {pos:"2", name:"Body Weight Cyclist Squats", pre:"× 10"},
-            {pos:"3", name:"Low Plank", pre:"30s"}
+            {pos:"1", name:"Pull Ups", sub:"Band or box assisted where needed", pre:"× 5"},
+            {pos:"2", name:"Press Ups", pre:"× 10"},
+            {pos:"3", name:"Squats", pre:"× 15"}
           ],
-          foot:"<b>90 seconds rest between sets.</b>"},
-        { label:"Finisher", name:"3 Rounds For Time",
-          moves:[
-            {pos:"1", name:"Med Ball Slams", pre:"× 5"},
-            {pos:"2", name:"Mountain Climbers", pre:"× 30"}
-          ]}
+          foot:"<b>Time cap 40 minutes.</b> 100 pull ups, 200 press ups, 300 squats if you finish. Scale the pull ups early rather than late — they're what decides whether you get there."}
       ]},
 
-    { day:"Sat", date:"12 Dec", kindLabel:"Strength",
-      title:"Sumo + AMRAP",
-      tags:["Barbell · Rower · Kettlebells · Dumbbells","12 minute AMRAP"],
+    { day:"Sat", date:"19 Dec", kindLabel:"Strength",
+      title:"Snatch Grip Deadlift + A/B",
+      tags:["Barbell · Kettlebells · Plates · Rope","12 minute A/B"],
       blocks:[
-        { label:"Block A", name:"Sumo Deadlift", how:"Four sets of six.",
-          moves:[{name:"Sumo Deadlift", pre:"4 × 6"}]},
-        { label:"Finisher", name:"AMRAP 12 Minutes",
+        { label:"Block A", name:"Snatch Grip Deadlift", how:"Four sets of six.",
+          moves:[{name:"Snatch Grip Deadlift", pre:"4 × 6"}]},
+        { label:"Finisher", name:"A/B — 30s Work / 30s Rest", how:"A comes back between every B movement. Repeat for 2 rounds, 12 minutes in total.",
           moves:[
-            {pos:"1", name:"Row", pre:"5 cals"},
-            {pos:"2", name:"Goblet Knee to Stands", pre:"× 12"},
-            {pos:"3", name:"DB / KB Clean & Press", pre:"× 12"}
-          ]}
+            {pos:"A", name:"Skipping", pre:"30s"},
+            {pos:"B1", name:"KB Swings", pre:"30s"},
+            {pos:"B2", name:"Plate Rows", pre:"30s"},
+            {pos:"B3", name:"Abmat Sit Ups", pre:"30s"}
+          ],
+          foot:"<b>Order:</b> A → rest → B1 → rest → A → rest → B2 → rest → A → rest → B3 → rest. That's one round — do it twice."}
       ]},
 
-    { day:"Sun", date:"13 Dec", kindLabel:"Run Club", title:"Rise Up Run Club",
-      rest:true, restTitle:"Rise Up Run Club",
-      restNote:"Starts 9.30am" }
+    { day:"Sun", date:"20 Dec", kindLabel:"Rest", title:"Rest Day", rest:true }
   ],
 
   glossary:[
-    ["EMOM","Every minute on the minute. Start the next movement when the next minute begins."],
-    ["Tabata","Twenty seconds hard, ten seconds rest, eight rounds."],
-    ["AMRAP","As many rounds as possible in the time given."],
-    ["Cyclist squat","Heels raised on a plate or wedge, feet close together, sitting straight down. Hits the quads hard."],
-    ["Sprinter sit up","A sit up that finishes with one knee driving up to the opposite elbow, alternating sides."],
-    ["Knee to stand","Goblet hold, kneel down one knee at a time, then stand back up."],
-    ["Renegade Row","High plank on two dumbbells, rowing one at a time without letting the hips twist."],
-    ["Gorilla Row","Bent over a pair of bells on the floor, rowing one at a time while the other stays down as a brace."],
-    ["Sumo deadlift","Wide stance, hands inside the knees, chest up. More legs, less back than a conventional deadlift."],
+    ["For load","Add weight each round, as long as the form holds."],
+    ["Push press","A small dip and drive through the legs to start the weight moving, then press to lockout."],
+    ["Snatch grip","Hands as wide as the bar allows. Makes the deadlift longer and works the upper back hard."],
+    ["20/20/20","20 seconds on the first movement, 20 on the second, 20 rest."],
+    ["A/B","A comes back between every B movement, with rest after each."],
+    ["Toe tap crunch","Lying down, legs up, reaching your hands to your toes."],
+    ["Plank raises","From a forearm plank, pushing up onto your hands one arm at a time, then back down."],
     ["For time","Complete the work as fast as you can while the form holds up."]
   ]
 };
