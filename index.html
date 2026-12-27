@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Bewdley Bootcamp — Week of 21 December</title>
+<title>Bewdley Bootcamp — Week of 28 December</title>
 <meta name="description" content="This week's training at Bewdley Bootcamp.">
 <meta name="theme-color" content="#F5F2EC">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -246,7 +246,7 @@ p{margin:0 0 var(--sp-4)}
   <div class="bb-wrap">
     <span class="bb-eyebrow wk-mast__eyebrow">This week's training</span>
     <h1 class="wk-mast__mark"><span>Bewdley</span><span>Bootcamp</span></h1>
-    <p class="wk-mast__meta">Week of <b id="wk-range">Mon 21 – Sun 27 Dec</b> · <span id="wk-count"></span></p>
+    <p class="wk-mast__meta">Week of <b id="wk-range">Mon 28 Dec – Sun 3 Jan</b> · <span id="wk-count"></span></p>
     <a class="wk-cta wk-cta--top" id="wk-track-top" href="#" target="_blank" rel="noopener">Click Here to Log Your Weights</a>
   </div>
 </header>
@@ -294,84 +294,108 @@ p{margin:0 0 var(--sp-4)}
    ======================================================================= */
 const WEEK = {
   trackUrl:"https://track.bewdleybootcamp.co.uk",
-  range:"Mon 21 – Sun 27 Dec",
+  range:"Mon 28 Dec – Sun 3 Jan",
   days:[
-    { day:"Mon", date:"21 Dec", kindLabel:"Christmas",
-      title:"The 12 Days of Fitmas 🎄",
-      tags:[{text:"Fancy dress prizes every class",mark:true},"Sing along"],
+    { day:"Mon", date:"28 Dec", kindLabel:"Bank Holiday",
+      title:"3 × 6 Minute AMRAPs",
+      tags:[{text:"07:00 · 09:30 · 17:15",mark:true},"3 min rest between","Plates · Kettlebells · Dumbbells · Cardio"],
       blocks:[
-        { label:"How it works", name:"Like The Song", how:"Each new day adds the next exercise, then you count back down through every one before it. Twelve rounds in all.",
+        { label:"AMRAP 1", name:"6 Minutes",
           moves:[
-            {pos:"R1", name:"1 × 🌳", pre:"1 rep"},
-            {pos:"R2", name:"2 × 🕊️, 1 × 🌳", pre:"3 reps"},
-            {pos:"R3", name:"3 × 🐓, 2 × 🕊️, 1 × 🌳", pre:"6 reps"},
-            {pos:"…", name:"All the way to 12 × 🥁", pre:"78 reps"}
+            {pos:"1", name:"Plate Rows", pre:"× 12"},
+            {pos:"2", name:"KB Swings", pre:"× 12"},
+            {pos:"3", name:"Plank", pre:"30s"}
           ],
-          foot:"<b>364 reps by the end</b> — and you'll do the 🌳 twelve times."},
-        { label:"The twelve days", name:"Work Out What They Are", emoji:true,
+          foot:"<b>3 minutes rest, then AMRAP 2.</b>"},
+        { label:"AMRAP 2", name:"6 Minutes",
           moves:[
-            {pos:"1", name:"🌳", pre:"× 1"},
-            {pos:"2", name:"🕊️", pre:"× 2"},
-            {pos:"3", name:"🐓", pre:"× 3"},
-            {pos:"4", name:"🐦‍⬛", pre:"× 4"},
-            {pos:"5", name:"💍", pre:"× 5"},
-            {pos:"6", name:"🪿", pre:"× 6"},
-            {pos:"7", name:"🦢", pre:"× 7"},
-            {pos:"8", name:"🐄", pre:"× 8"},
-            {pos:"9", name:"💃", pre:"× 9"},
-            {pos:"10", name:"🏃", pre:"× 10"},
-            {pos:"11", name:"🪈", pre:"× 11"},
-            {pos:"12", name:"🥁", pre:"× 12"}
+            {pos:"1", name:"Row / Ski / Bike", pre:"8 / 10 cals"},
+            {pos:"2", name:"DB Walking Lunges", pre:"12 steps"},
+            {pos:"3", name:"Lateral Hops over DB", pre:"× 12"}
           ],
-          foot:"<b>All will be revealed in class.</b> Fancy dress encouraged — there's a prize in every class."}
+          foot:"<b>3 minutes rest, then AMRAP 3.</b>"},
+        { label:"AMRAP 3", name:"6 Minutes",
+          moves:[
+            {pos:"1", name:"Run / Skip", sub:"100m run or 100 skips", pre:"100"},
+            {pos:"2", name:"DB Devil's Press", pre:"× 8"},
+            {pos:"3", name:"Sit Ups", pre:"× 6"}
+          ]}
       ]},
 
-    { day:"Tue", date:"22 Dec", kindLabel:"Bootcamp 45",
-      title:"4 × 3 Minute AMRAPs",
-      tags:["45 minutes","Kettlebells · Plates · Med Ball"],
+    { day:"Tue", date:"29 Dec", kindLabel:"Bootcamp 45",
+      title:"Shrinking Rest Circuit",
+      tags:[{text:"09:30 · 18:00",mark:true},"45 minutes","Box · Kettlebells · TRX"],
       blocks:[
-        { label:"Main piece", name:"Alternating AMRAPs", how:"Two 3-minute AMRAPs, done twice each — A, B, A, B. 90 seconds rest between every one.",
+        { label:"The rounds", name:"Same Stations, Less Rest", how:"Work through all four stations each round. The rest gets shorter as you go.",
           moves:[
-            {pos:"A", name:"KB Swings", pre:"× 10"},
-            {pos:"A", name:"Sit Ups", pre:"× 10"},
-            {pos:"A", name:"Press Ups", pre:"× 5"},
-            {pos:"B", name:"Squats", pre:"× 15"},
-            {pos:"B", name:"Plate Ground to Overhead", pre:"× 15"},
-            {pos:"B", name:"Med Ball Slams", pre:"× 5"}
-          ],
-          foot:"<b>Count your rounds on each AMRAP.</b> Second time through, try to beat the first."}
+            {pos:"R1", name:"30s on / 30s off", pre:"1 circuit"},
+            {pos:"R2", name:"40s on / 20s off", pre:"1 circuit"},
+            {pos:"R3", name:"30s on / 15s off", pre:"2 circuits"}
+          ]},
+        { label:"The stations", name:"Four Stations",
+          moves:[
+            {pos:"1", name:"Step Ups", pre:""},
+            {pos:"2", name:"KB SDLHP", pre:""},
+            {pos:"3", name:"TRX Rows", pre:""},
+            {pos:"4", name:"Shoulder Taps", pre:""}
+          ]}
       ]},
 
-    { day:"Wed", date:"23 Dec", kindLabel:"Strength",
-      title:"12 Lifts of Christmas",
-      tags:["Barbell · Cardio machines","12 rounds"],
+    { day:"Wed", date:"30 Dec", kindLabel:"Strength",
+      title:"Squat + Bench + 4 Rounds",
+      tags:[{text:"07:00 · 09:30 · 12:30 · 17:15 · 18:30",mark:true},"Barbell · Dumbbells · Sled · Bar"],
       blocks:[
-        { label:"Main piece", name:"12 Reps Down to 1", how:"12 of each, then 11 of each, then 10 — all the way down to 1.",
+        { label:"Block A", name:"Back Squats",
+          moves:[{name:"Back Squat", pre:"4 × 6"}]},
+        { label:"Block B", name:"DB Bench Press",
+          moves:[{name:"DB Bench Press", pre:"4 × 8"}]},
+        { label:"Finisher", name:"4 Rounds",
           moves:[
-            {pos:"1", name:"Deadlift", pre:"12 → 1"},
-            {pos:"2", name:"Bench Press", pre:"12 → 1"},
-            {pos:"3", name:"Calories", sub:"Any cardio machine", pre:"12 → 1"}
+            {pos:"1", name:"Sled Push", pre:"20m"},
+            {pos:"2", name:"Inch Worm Press Ups", pre:"× 5"},
+            {pos:"3", name:"Hanging Knee Raises", pre:"× 10"},
+            {pos:"4", name:"Lateral Hops over DB", pre:"× 15"}
           ],
-          foot:"<b>78 reps of each by the end.</b> Pick weights you can still move well in the 12s."},
-        { label:"Bonus — free", name:"Kids' 12 Days of Christmas", how:"A child-friendly version of the 12 Days at 10.30am. Free — bring the kids along.",
+          foot:"<b>60 seconds rest per round.</b>"}
+      ]},
+
+    { day:"Thu", date:"31 Dec", kindLabel:"New Year's Eve",
+      title:"31 / 12 / 2026",
+      tags:[{text:"09:30 only",mark:true},"45 minutes","Dumbbells · Kettlebells"],
+      blocks:[
+        { label:"Main piece", name:"AMRAP 15 Minutes",
+          moves:[
+            {pos:"1", name:"Squats", pre:"× 31"},
+            {pos:"2", name:"DB Snatches", pre:"× 12"},
+            {pos:"3", name:"KB Gorilla Rows", pre:"× 20"},
+            {pos:"4", name:"Mountain Climbers", pre:"× 26"}
+          ],
+          foot:"<b>31 · 12 · 20 · 26 — it's today's date.</b> One class only today, so book in."}
+      ]},
+
+    { day:"Fri", date:"1 Jan", kindLabel:"Closed", title:"New Year's Day",
+      rest:true, restTitle:"Gym closed", restNote:"Happy New Year." },
+
+    { day:"Sat", date:"2 Jan", kindLabel:"Saturday",
+      title:"TBC",
+      tags:[{text:"08:00 · 09:00",mark:true}],
+      blocks:[
+        { label:"Coming soon", name:"Programming to Follow", how:"Saturday's session goes up later in the week. Classes are on at 08:00 and 09:00.",
           moves:[]}
       ]},
 
-    { day:"Thu", date:"24 Dec", kindLabel:"Closed", title:"Christmas Eve",
-      rest:true, restTitle:"Gym closed", restNote:"Merry Christmas. Back Monday 28 December." },
-    { day:"Fri", date:"25 Dec", kindLabel:"Closed", title:"Christmas Day",
-      rest:true, restTitle:"Gym closed", restNote:"Merry Christmas from Bewdley Bootcamp. Back Monday 28 December." },
-    { day:"Sat", date:"26 Dec", kindLabel:"Closed", title:"Boxing Day",
-      rest:true, restTitle:"Gym closed", restNote:"Back Monday 28 December — classes at 07:00, 09:30 and 17:15." },
-    { day:"Sun", date:"27 Dec", kindLabel:"Closed", title:"Closed",
-      rest:true, restTitle:"Gym closed", restNote:"Back Monday 28 December — classes at 07:00, 09:30 and 17:15." }
+    { day:"Sun", date:"3 Jan", kindLabel:"Closed", title:"Closed",
+      rest:true, restTitle:"Gym closed", restNote:"Back to the full timetable on Monday 4 January." }
   ],
 
   glossary:[
-    ["12 Days","Round 1 is exercise 1. Round 2 adds exercise 2, then back to exercise 1. Each round adds the next day and counts back down — like the song."],
     ["AMRAP","As many rounds as possible in the time given."],
-    ["GTOH","Ground to overhead. Any way you like, as long as it starts on the floor and finishes locked out."],
-    ["Calories","Measured on the rower, bike or ski — whichever you're on."]
+    ["30/15","30 seconds work, 15 seconds rest."],
+    ["SDLHP","Sumo deadlift high pull. Wide stance, pull from the floor to under the chin, elbows leading."],
+    ["Devil's Press","A burpee with a dumbbell in each hand, then swing both up overhead in one move."],
+    ["Inch Worm Press Up","Hands to the floor, walk out to a plank, do a press up, walk back in."],
+    ["Gorilla Row","Bent over a pair of bells on the floor, rowing one at a time while the other stays down as a brace."],
+    ["Lateral hops","Two-footed jumps side to side over a dumbbell on the floor."]
   ]
 };
 
